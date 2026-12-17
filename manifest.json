@@ -1,6 +1,116 @@
 {
-  "version": "c0332d66d4019f39",
-  "builtAt": "2026-12-09T16:30:57.884Z",
-  "files": 1095,
-  "installPath": ".agents/code-a-ton-package/code-a-ton"
+  "version": "1.1.0",
+  "releasedAt": "2026-12-17T01:36:49.152Z",
+  "contentHash": "324f0fcaa19cbe29961581522152941c9f1a439587f83fbc3849326d63e7d3e2",
+  "activeIcons": [
+    {
+      "name": "alert-warning",
+      "keywords": [
+        "alert",
+        "warning",
+        "caution",
+        "triangle"
+      ],
+      "sha256": "8d49f80720defd72106346e1759bc660d5e7212520de2f3fe0410e1dc448de5e"
+    },
+    {
+      "name": "check-circle",
+      "keywords": [
+        "check",
+        "success",
+        "valid",
+        "complete"
+      ],
+      "sha256": "935501c405126bc0d720abf7488ccad73b88e1b4181eda763dd2e9d661f238d7"
+    },
+    {
+      "name": "close-x",
+      "keywords": [
+        "close",
+        "dismiss",
+        "cancel",
+        "remove"
+      ],
+      "sha256": "b094b098ddd869de028dc6cee28b18f69f6571e96a59c42c69f135e9c0b35ec0"
+    },
+    {
+      "name": "download-tray",
+      "keywords": [
+        "download",
+        "export",
+        "save",
+        "file"
+      ],
+      "sha256": "ea357694719d97619ce47c1d036a7bf8754392121294acfb0be07ccced3796c4"
+    },
+    {
+      "name": "edit-pencil",
+      "keywords": [
+        "edit",
+        "pencil",
+        "modify",
+        "rename"
+      ],
+      "sha256": "67287a04183b73a1a70c4cbdb532764e84c5a13efffc690fac5dfd523aac0eec"
+    },
+    {
+      "name": "filter-funnel",
+      "keywords": [
+        "filter",
+        "funnel",
+        "sort",
+        "refine"
+      ],
+      "sha256": "eeca1d3a8b55a52f933ba97e555f46d64890fce7dd833c24c93da50530aa2039"
+    },
+    {
+      "name": "info-circle",
+      "keywords": [
+        "info",
+        "help",
+        "details",
+        "tooltip"
+      ],
+      "sha256": "3b7a77e65364608a983a751e9fc4abb31f93ed7b091581bf5e08d273acc7825d"
+    },
+    {
+      "name": "search-magnifier",
+      "keywords": [
+        "search",
+        "find",
+        "lookup",
+        "magnifier"
+      ],
+      "sha256": "13f057e97cfcd46c28198f38f52b504c12b729063222bb5bf692fb0484602e45"
+    },
+    {
+      "name": "settings-gear",
+      "keywords": [
+        "settings",
+        "gear",
+        "config",
+        "preferences"
+      ],
+      "sha256": "75ebbf3c593d13e56034073887b9fcf5d5e25a5e97efbafcf0ce972658a6c454"
+    },
+    {
+      "name": "sync-refresh",
+      "keywords": [
+        "sync",
+        "refresh",
+        "reload",
+        "figma"
+      ],
+      "sha256": "542233c9837f7c6d8ad87f6d5a0b8aecabf25b26a52c16a0cbc3a9fc0c7b8ec4"
+    }
+  ],
+  "deprecated": {
+    "gear-old": "settings-gear"
+  },
+  "retired": {
+    "legacy-search": "search-magnifier"
+  },
+  "verifiedRequestIds": [
+    "WRIKE-90481224"
+  ]
 }
